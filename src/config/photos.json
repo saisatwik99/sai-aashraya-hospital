@@ -1,0 +1,130 @@
+{
+  "camp": {
+    "width": 2232,
+    "height": 1601,
+    "widths": [
+      480,
+      960,
+      1440
+    ]
+  },
+  "land": {
+    "width": 2232,
+    "height": 1404,
+    "widths": [
+      480,
+      960
+    ]
+  },
+  "rising": {
+    "width": 2232,
+    "height": 1242,
+    "widths": [
+      480,
+      960
+    ]
+  },
+  "colours": {
+    "width": 2232,
+    "height": 1026,
+    "widths": [
+      480,
+      960
+    ]
+  },
+  "mother-child": {
+    "width": 1456,
+    "height": 1677,
+    "widths": [
+      480,
+      960
+    ]
+  },
+  "consult": {
+    "width": 1980,
+    "height": 1600,
+    "widths": [
+      640,
+      1200,
+      1800
+    ]
+  },
+  "checkup": {
+    "width": 1472,
+    "height": 1140,
+    "widths": [
+      480,
+      960
+    ]
+  },
+  "examination": {
+    "width": 2232,
+    "height": 1473,
+    "widths": [
+      480,
+      960
+    ]
+  },
+  "medicines": {
+    "width": 1488,
+    "height": 800,
+    "widths": [
+      480,
+      960
+    ]
+  },
+  "echo": {
+    "width": 1280,
+    "height": 877,
+    "widths": [
+      480,
+      960
+    ]
+  },
+  "hospital-front": {
+    "width": 1176,
+    "height": 1269,
+    "widths": [
+      480,
+      800,
+      1176
+    ]
+  },
+  "care": {
+    "width": 1368,
+    "height": 1600,
+    "widths": [
+      480,
+      800,
+      1368
+    ]
+  },
+  "schoolboy": {
+    "width": 1200,
+    "height": 1562,
+    "widths": [
+      480,
+      800,
+      1200
+    ]
+  },
+  "blood-pressure": {
+    "width": 1280,
+    "height": 1200,
+    "widths": [
+      480,
+      800,
+      1200,
+      1280
+    ]
+  },
+  "joy": {
+    "width": 1120,
+    "height": 900,
+    "widths": [
+      480,
+      800,
+      1120
+    ]
+  }
+}
