@@ -1,3 +1,5 @@
+import { withBasePath } from "@/lib/base-path";
+
 /*
  * The five languages of the site. English is served at `/`; each of the
  * others has its own address: `/kn/`, `/te/`, `/ta/`, `/hi/`.
@@ -13,7 +15,8 @@ export const translatedLocales = locales.filter((locale) => locale !== defaultLo
 
 export const isLocale = (value: string): value is Locale => (locales as readonly string[]).includes(value);
 
-export const localePath = (locale: Locale) => (locale === defaultLocale ? "/" : `/${locale}/`);
+/** The address of the page in the given language. */
+export const localePath = (locale: Locale) => withBasePath(locale === defaultLocale ? "/" : `/${locale}/`);
 
 /*
  * What each language calls itself, and the hospital's promise in that

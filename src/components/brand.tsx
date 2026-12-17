@@ -1,9 +1,10 @@
 import type { Dictionary } from "@/i18n/dictionary";
+import { withBasePath } from "@/lib/base-path";
 
 /** The Sai Aashraya logo. It was drawn for a white ground. */
 export function Logo({ alt = "", className }: { alt?: string; className?: string }) {
   // eslint-disable-next-line @next/next/no-img-element -- a small static file; nothing for next/image to do in a static export
-  return <img src="/brand/logo.webp" alt={alt} width={289} height={420} className={className} />;
+  return <img src={withBasePath("/brand/logo.webp")} alt={alt} width={289} height={420} className={className} />;
 }
 
 /** The logo with the hospital's name beside it. It leads to the top of the page. */

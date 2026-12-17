@@ -1,4 +1,5 @@
 import { type PhotoName, photos } from "@/config/photos";
+import { withBasePath } from "@/lib/base-path";
 
 /**
  * A photograph from `public/photos`. Each one is stored at a few widths so a
@@ -23,15 +24,16 @@ export function Photo({
   priority?: boolean;
 }) {
   const { width, height, widths } = photos[name];
+  const file = withBasePath(`/photos/${name}`);
   return (
     <picture>
       <source
         type="image/webp"
-        srcSet={widths.map((w) => `/photos/${name}-${w}.webp ${w}w`).join(", ")}
+        srcSet={widths.map((w) => `${file}-${w}.webp ${w}w`).join(", ")}
         sizes={sizes}
       />
       <img
-        src={`/photos/${name}.jpg`}
+        src={`${file}.jpg`}
         alt={alt}
         width={width}
         height={height}
