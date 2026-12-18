@@ -18,16 +18,10 @@ export const isLocale = (value: string): value is Locale => (locales as readonly
 /** The address of the page in the given language. */
 export const localePath = (locale: Locale) => withBasePath(locale === defaultLocale ? "/" : `/${locale}/`);
 
-/*
- * What each language calls itself, and the hospital's promise in that
- * language. These are shown together on every page, whatever its language,
- * so that a reader finds their own. The four translations need a native
- * reader's check.
- */
-export const localeInfo: Record<Locale, { name: string; free: string; freeSentence: string }> = {
-  en: { name: "English", free: "Free", freeSentence: "Treatment is completely free" },
-  kn: { name: "ಕನ್ನಡ", free: "ಉಚಿತ", freeSentence: "ಚಿಕಿತ್ಸೆ ಸಂಪೂರ್ಣವಾಗಿ ಉಚಿತ" },
-  te: { name: "తెలుగు", free: "ఉచితం", freeSentence: "చికిత్స పూర్తిగా ఉచితం" },
-  ta: { name: "தமிழ்", free: "இலவசம்", freeSentence: "சிகிச்சை முற்றிலும் இலவசம்" },
-  hi: { name: "हिन्दी", free: "निःशुल्क", freeSentence: "इलाज पूरी तरह निःशुल्क है" },
+export const languageNames: Record<Locale, string> = {
+  en: "English",
+  kn: "ಕನ್ನಡ",
+  te: "తెలుగు",
+  ta: "தமிழ்",
+  hi: "हिन्दी",
 };

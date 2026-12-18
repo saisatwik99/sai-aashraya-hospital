@@ -1,0 +1,328 @@
+/* ---------- Colour ---------- */
+
+:root {
+  --sandal: #9e7c61;
+  --sandal-text: #7a5c45; /* the same hue, dark enough for small words on a light ground */
+  --sand: #d9c0a8; /* the same hue, light enough for small words and marks on a dark ground */
+  --espresso: #1d1612; /* the darkest surface, and the colour of text */
+  --bone: #f7f2ec; /* the page */
+  --paper: #fdfbf8; /* a lighter surface on the page */
+  --tint: #efe5da; /* a pale wash of sandal */
+  --muted: #6e5a4c; /* quieter text */
+  --heart: #c8452a; /* from the emblem: the emergency line, and nothing else */
+  --heart-text: #b3381e;
+
+  --line: color-mix(in srgb, var(--espresso) 14%, transparent);
+  --line-light: rgb(255 255 255 / 0.24);
+
+  --display: var(--faculty), var(--kannada), var(--telugu), var(--tamil), var(--devanagari), Georgia, serif;
+  --text: var(--instrument), system-ui, sans-serif;
+
+  --radius: 0.25rem;
+  --wrap: 80rem;
+  --gutter: clamp(1.25rem, 4vw, 3rem);
+}
+
+/* ---------- Base ---------- */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+html {
+  /* On a very wide screen the whole page is drawn larger, so that it fills the screen and does not sit small in the middle. */
+  font-size: clamp(100%, 0.8vw, 150%);
+  scroll-behavior: smooth;
+  scroll-padding-top: 5.5rem;
+  -webkit-text-size-adjust: 100%;
+}
+body {
+  margin: 0;
+  background: var(--bone);
+  color: var(--espresso);
+  font-family: var(--text);
+  font-size: 1.0625rem;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+img {
+  display: block;
+  max-width: 100%;
+}
+a {
+  color: inherit;
+  text-decoration: none;
+}
+h1,
+h2,
+h3,
+h4,
+p,
+ul,
+ol,
+dl,
+dd,
+figure,
+blockquote {
+  margin: 0;
+}
+ul,
+ol {
+  padding: 0;
+  list-style: none;
+}
+:focus-visible {
+  outline: 2px solid var(--sandal);
+  outline-offset: 3px;
+}
+::selection {
+  background: var(--sandal);
+  color: var(--espresso);
+}
+
+/* ---------- Type ---------- */
+
+.display-xl,
+.display-l,
+.display-m,
+.display-s {
+  font-family: var(--display);
+  font-weight: 400;
+  text-wrap: balance;
+}
+.display-xl {
+  font-size: clamp(2.375rem, 4.4vw, 4rem);
+  line-height: 1.04;
+  letter-spacing: -0.022em;
+}
+.display-l {
+  font-size: clamp(1.875rem, 3.2vw, 2.75rem);
+  line-height: 1.12;
+  letter-spacing: -0.016em;
+}
+.display-m {
+  font-size: clamp(1.375rem, 2.1vw, 1.75rem);
+  line-height: 1.28;
+  letter-spacing: -0.008em;
+}
+.display-s {
+  font-size: 1.25rem;
+  line-height: 1.35;
+}
+/* Kannada, Telugu, Tamil and Hindi stand taller and carry marks above and below the line. */
+:is(:lang(kn), :lang(te), :lang(ta), :lang(hi), :lang(sa)) {
+  letter-spacing: 0;
+  line-height: 1.5;
+}
+
+/* A small line in spaced capitals, as on a foundation stone. */
+.label {
+  font-family: var(--display);
+  font-size: 0.75rem;
+  line-height: 1.4;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--sandal-text);
+}
+.lead {
+  font-size: 1.125rem;
+  line-height: 1.6;
+  text-wrap: pretty;
+}
+.small {
+  font-size: 0.875rem;
+  line-height: 1.55;
+}
+.muted {
+  color: var(--muted);
+}
+
+/* ---------- Layout ---------- */
+
+.wrap {
+  width: 100%;
+  max-width: calc(var(--wrap) + 2 * var(--gutter));
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+}
+.band {
+  padding-block: clamp(4.5rem, 9vw, 9rem);
+}
+.on-sandal {
+  background: var(--sandal);
+  color: #fff;
+}
+.on-espresso {
+  background: var(--espresso);
+  color: var(--bone);
+}
+.on-espresso .label {
+  color: var(--sand);
+}
+.on-tint {
+  background: var(--tint);
+}
+/* A title on the left, and what belongs to it on the right. */
+.split {
+  display: grid;
+  gap: 2rem;
+}
+@media (min-width: 60rem) {
+  .split {
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+  }
+}
+
+/* ---------- The kolam: the brand's one ornament ---------- */
+
+.kolam {
+  display: block;
+  width: 2rem;
+  height: 2rem;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.1;
+  stroke-linecap: round;
+  color: var(--sand);
+}
+.kolam circle {
+  fill: currentColor;
+  stroke: none;
+}
+
+/* ---------- Buttons and links ---------- */
+
+.btn {
+  display: inline-flex;
+  min-height: 2.875rem;
+  align-items: center;
+  gap: 0.625rem;
+  padding: 0.5rem 1.25rem;
+  border: 1px solid transparent;
+  border-radius: var(--radius);
+  font-size: 0.9375rem;
+  font-weight: 500;
+  line-height: 1.3;
+  transition:
+    background-color 0.25s,
+    color 0.25s,
+    border-color 0.25s;
+}
+.btn svg {
+  width: 1.125rem;
+  height: 1.125rem;
+  flex: none;
+}
+/* On a photograph or a dark ground. */
+.btn-light {
+  background: #fff;
+  color: var(--espresso);
+}
+.btn-light:hover {
+  background: var(--tint);
+}
+/* On the page. */
+.btn-dark {
+  background: var(--espresso);
+  color: var(--bone);
+}
+.btn-dark:hover {
+  background: color-mix(in srgb, var(--espresso) 84%, #fff);
+}
+.btn-line {
+  border-color: color-mix(in srgb, currentColor 40%, transparent);
+}
+.btn-line:hover {
+  border-color: currentColor;
+}
+.link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.375rem;
+  font-weight: 500;
+  text-decoration: underline;
+  text-decoration-color: color-mix(in srgb, currentColor 40%, transparent);
+  text-underline-offset: 0.35em;
+}
+.link:hover {
+  text-decoration-color: currentColor;
+}
+
+/* ---------- Photographs ---------- */
+
+.photo {
+  position: relative;
+  overflow: hidden;
+  border-radius: var(--radius);
+  background: var(--tint);
+}
+.photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+/* The note on a photograph that says where it was taken. */
+.credit {
+  font-size: 0.8125rem;
+  line-height: 1.4;
+  color: rgb(255 255 255 / 0.85);
+}
+.photo .credit {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  padding: 2.5rem 1.25rem 1rem;
+  background: linear-gradient(transparent, rgb(29 22 18 / 0.55));
+}
+
+/* ---------- The lockup: emblem and name ---------- */
+
+.lockup {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+.lockup img {
+  width: auto;
+  height: 2.625rem;
+}
+.lockup-name {
+  display: flex;
+  flex-direction: column;
+}
+.lockup-name b {
+  font-family: var(--display);
+  font-size: 1.3125rem;
+  font-weight: 400;
+  line-height: 1.15;
+  letter-spacing: -0.01em;
+}
+.lockup-name span {
+  margin-top: 0.1875rem;
+  font-family: var(--display);
+  font-size: 0.5938rem;
+  line-height: 1.3;
+  letter-spacing: 0.17em;
+  text-transform: uppercase;
+  opacity: 0.78;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+.pulse-dot {
+  width: 0.4375rem;
+  height: 0.4375rem;
+  border-radius: 50%;
+  background: var(--heart);
+}

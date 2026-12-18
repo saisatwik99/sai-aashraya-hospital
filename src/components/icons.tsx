@@ -18,35 +18,26 @@ function Icon({ className, children }: IconProps & { children: React.ReactNode }
   );
 }
 
-export const PhoneIcon = (p: IconProps) => (
-  <Icon {...p}>
-    <path d="M5 4h3.500l1.600 4.200-2 1.400a12 12 0 0 0 6.300 6.300l1.400-2 4.200 1.600V19a2 2 0 0 1-2.200 2A16.500 16.500 0 0 1 3 6.200 2 2 0 0 1 5 4Z" />
-  </Icon>
-);
-
-export const CalendarIcon = (p: IconProps) => (
-  <Icon {...p}>
-    <rect x="3.750" y="5.250" width="16.500" height="15" rx="1.500" />
-    <path d="M3.750 9.750h16.500M8 3.250v3.500M16 3.250v3.500M9.250 15l2 2 3.750-4" />
-  </Icon>
-);
-
-export const PapersIcon = (p: IconProps) => (
-  <Icon {...p}>
-    <path d="M13.500 3.250H7a1.500 1.500 0 0 0-1.500 1.500v14.500a1.500 1.500 0 0 0 1.500 1.500h10a1.500 1.500 0 0 0 1.500-1.500V8.250l-5-5Z" />
-    <path d="M13.500 3.250v5h5M8.750 12.750h6.500M8.750 16.250h6.500" />
-  </Icon>
-);
-
 export const ArrowRightIcon = (p: IconProps) => (
   <Icon {...p}>
     <path d="M4.500 12h15M13.500 6l6 6-6 6" />
   </Icon>
 );
 
-export const ArrowUpRightIcon = (p: IconProps) => (
-  <Icon {...p}>
-    <path d="M7 17 17 7M8.500 7H17v8.500" />
+export const PlusIcon = () => (
+  <Icon>
+    <path d="M12 5v14M5 12h14" />
+  </Icon>
+);
+
+export const Kolam = () => (
+  <Icon className="kolam">
+    <path d="M12 12c2.5-3.8 9.5-4 9.5 0s-7 3.8-9.5 0c-2.5-3.8-9.5-4-9.5 0s7 3.8 9.5 0Z" />
+    <path d="M12 12c-3.8 2.5-4 9.5 0 9.5s3.8-7 0-9.5c-3.8-2.5-4-9.5 0-9.5s3.8 7 0 9.5Z" />
+    <circle cx="17.4" cy="12" r=".9" />
+    <circle cx="6.6" cy="12" r=".9" />
+    <circle cx="12" cy="6.6" r=".9" />
+    <circle cx="12" cy="17.4" r=".9" />
   </Icon>
 );
 
@@ -66,11 +57,5 @@ export const GlobeIcon = (p: IconProps) => (
   <Icon {...p}>
     <circle cx="12" cy="12" r="8.500" />
     <path d="M3.500 12h17M12 3.500c2.400 2.300 3.600 5.100 3.600 8.500s-1.200 6.200-3.600 8.500c-2.400-2.300-3.600-5.100-3.600-8.500s1.200-6.200 3.600-8.500Z" />
-  </Icon>
-);
-
-export const PulseIcon = (p: IconProps) => (
-  <Icon {...p}>
-    <path d="M2.750 12.500h4l2.500-6.500 4.500 12 2.500-5.500h5" />
   </Icon>
 );

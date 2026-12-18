@@ -1,11 +1,13 @@
 {
   "camp": {
-    "width": 2232,
-    "height": 1601,
+    "width": 2610,
+    "height": 2134,
     "widths": [
       480,
       960,
-      1440
+      1440,
+      1920,
+      2610
     ]
   },
   "land": {
@@ -33,11 +35,12 @@
     ]
   },
   "mother-child": {
-    "width": 1456,
-    "height": 1677,
+    "width": 1500,
+    "height": 1420,
     "widths": [
       480,
-      960
+      960,
+      1500
     ]
   },
   "consult": {
@@ -74,29 +77,34 @@
     ]
   },
   "echo": {
-    "width": 1280,
-    "height": 877,
+    "width": 1500,
+    "height": 1565,
     "widths": [
       480,
-      960
+      960,
+      1500
     ]
   },
   "hospital-front": {
-    "width": 1176,
-    "height": 1269,
+    "width": 2560,
+    "height": 1200,
     "widths": [
       480,
       800,
-      1176
+      1176,
+      1600,
+      1920,
+      2560
     ]
   },
   "care": {
-    "width": 1368,
-    "height": 1600,
+    "width": 1800,
+    "height": 1219,
     "widths": [
       480,
       800,
-      1368
+      1368,
+      1800
     ]
   },
   "schoolboy": {
@@ -125,6 +133,94 @@
       480,
       800,
       1120
+    ]
+  },
+  "campus": {
+    "width": 3200,
+    "height": 1440,
+    "widths": [
+      640,
+      1280,
+      1920,
+      2560
+    ]
+  },
+  "site-2021-10": {
+    "width": 2880,
+    "height": 1920,
+    "widths": [
+      480,
+      960,
+      1440
+    ]
+  },
+  "site-2022-01": {
+    "width": 2880,
+    "height": 1920,
+    "widths": [
+      480,
+      960,
+      1440
+    ]
+  },
+  "site-2022-07": {
+    "width": 2310,
+    "height": 1540,
+    "widths": [
+      480,
+      960,
+      1440
+    ]
+  },
+  "site-2023-03": {
+    "width": 2310,
+    "height": 1540,
+    "widths": [
+      480,
+      960,
+      1440
+    ]
+  },
+  "site-2024-12": {
+    "width": 2310,
+    "height": 1540,
+    "widths": [
+      480,
+      960,
+      1440
+    ]
+  },
+  "site-2025-08": {
+    "width": 2310,
+    "height": 1540,
+    "widths": [
+      480,
+      960,
+      1440
+    ]
+  },
+  "pillar-food": {
+    "width": 2760,
+    "height": 2070,
+    "widths": [
+      480,
+      960
+    ]
+  },
+  "pillar-educare": {
+    "width": 2880,
+    "height": 2160,
+    "widths": [
+      480,
+      960
+    ]
+  },
+  "pillar-sociocare": {
+    "width": 2880,
+    "height": 2160,
+    "widths": [
+      480,
+      960
     ]
   }
 }

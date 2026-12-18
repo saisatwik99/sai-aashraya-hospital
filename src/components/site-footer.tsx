@@ -1,79 +1,60 @@
-import { footerLinks, mainSite, mainSiteLabel, phones } from "@/config/site";
+import { footerLinks, mainSite, mainSiteLabel, type PageId, phones } from "@/config/site";
 import type { Dictionary } from "@/i18n/dictionary";
+import { languageNames, locales, type Locale } from "@/i18n/locales";
 import { telHref } from "@/lib/format";
-import { Accent } from "./accent";
-import { Logo } from "./brand";
-import { ArrowUpRightIcon } from "./icons";
-import { container, panel } from "./styles";
+import { linkHref, newTabProps, pageHref } from "@/lib/links";
+import { Kolam } from "./icons";
 
-const year = new Date().getFullYear();
+type FooterProps = { locale: Locale; t: Dictionary; current?: PageId };
 
-/** The close of the page: the motto, where the hospital is, the helpline, and the page's links once more. */
-export function SiteFooter({ t }: { t: Dictionary }) {
-  const { footer, contact, common } = t;
+export function SiteFooter({ locale, t, current }: FooterProps) {
+  const { footer, contact } = t;
   return (
-    <footer id="contact" className={`${panel} my-3 bg-umber-deep text-white sm:my-4 lg:my-5`}>
-      <div className={`${container} pt-16 sm:pt-24 lg:pt-28`}>
-        <div className="flex flex-col-reverse gap-10 sm:flex-row sm:items-end sm:justify-between">
-          <p className="title-closing max-w-[40rem]">
-            <Accent text={footer.motto} word={footer.mottoAccent} className="text-sandal" />
-          </p>
-          <span className="flex h-28 w-28 shrink-0 items-center justify-center rounded-full bg-white sm:h-36 sm:w-36">
-            <Logo alt={t.brand.name} className="h-[76px] w-auto sm:h-[98px]" />
-          </span>
-        </div>
-
-        <div className="mt-14 grid gap-10 border-t border-white/15 py-12 sm:mt-20 sm:grid-cols-3 sm:gap-8 sm:py-14">
+    <footer id="contact" className="site-footer on-espresso">
+      <div className="wrap">
+        <Kolam />
+        <p className="display-xl">{footer.motto}</p>
+        <div className="footer-grid">
           <div>
-            <h2 className="eyebrow text-sandal">{contact.title}</h2>
-            <address className="mt-5 text-[17px] leading-[29px] not-italic">
+            <h2 className="label">{contact.title}</h2>
+            <p>
               {contact.name}
               <br />
-              <span className="text-white/70">{contact.address}</span>
-            </address>
+              <span className="text-white/75">{contact.address}</span>
+            </p>
           </div>
-
           <div>
-            <h2 className="eyebrow text-sandal">{t.appointments.phoneLabel}</h2>
-            {phones.helpline ? (
-              <a
-                href={telHref(phones.helpline)}
-                className="mt-4 block font-serif text-[1.875rem] leading-10 tracking-[-0.01em] tabular-nums"
-              >
-                {phones.helpline}
-              </a>
-            ) : (
-              <p className="mt-4 font-serif text-[1.625rem] leading-9 tracking-(--serif-tracking)">{common.toBeAnnounced}</p>
-            )}
+            <h2 className="label">{t.appointments.phoneLabel}</h2>
+            <p className="display-s">
+              {phones.helpline ? (
+                <a href={telHref(phones.helpline)}>{phones.helpline}</a>
+              ) : t.common.toBeAnnounced}
+            </p>
           </div>
-
           <nav aria-label={footer.navLabel}>
-            <h2 className="eyebrow text-sandal">{footer.onThisPage}</h2>
-            <ul className="mt-5 flex flex-col gap-2.5 text-[17px] leading-7">
+            <h2 className="label">{t.header.menu}</h2>
+            <ul>
               {footerLinks.map((link) => (
                 <li key={link.id}>
-                  <a
-                    href={link.href}
-                    {...(link.external ? { target: "_blank", rel: "noopener" } : {})}
-                    className="inline-flex items-center gap-1.5 text-white/85 transition-colors hover:text-white"
-                  >
-                    {t.nav[link.id]}
-                    {link.external && <ArrowUpRightIcon className="h-4 w-4 text-sandal" />}
-                  </a>
+                  <a href={linkHref(link, locale)} {...newTabProps(link)}>{t.nav[link.id]}</a>
+                </li>
+              ))}
+            </ul>
+          </nav>
+          <nav aria-label={t.header.language}>
+            <h2 className="label">{t.header.language}</h2>
+            <ul>
+              {locales.map((code) => (
+                <li key={code}>
+                  <a href={pageHref(current, code)} hrefLang={code} lang={code}>{languageNames[code]}</a>
                 </li>
               ))}
             </ul>
           </nav>
         </div>
-
-        <div className="flex flex-col gap-2 border-t border-white/15 py-6 text-[14px] leading-6 text-white/70 sm:flex-row sm:items-center sm:justify-between">
+        <div className="footer-note small">
           <p>{footer.note}</p>
-          <p>
-            © {year} {footer.copyright} ·{" "}
-            <a href={mainSite} target="_blank" rel="noopener" className="text-white underline underline-offset-4">
-              {mainSiteLabel}
-            </a>
-          </p>
+          <p>© {new Date().getFullYear()} {footer.copyright} · <a href={mainSite}>{mainSiteLabel}</a></p>
         </div>
       </div>
     </footer>

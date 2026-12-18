@@ -1,0 +1,220 @@
+/* ---------- Opening: the copy stays still as the photographs dissolve ---------- */
+
+.hero {
+  position: relative;
+  display: grid;
+  min-height: 100vh;
+  min-height: 100svh;
+  grid-template-rows: 1fr auto;
+  overflow: hidden;
+  background: var(--espresso);
+  color: #fff;
+}
+.hero-gallery,
+.hero-gallery img,
+.hero-gallery::after {
+  position: absolute;
+  inset: 0;
+}
+.hero-gallery {
+  overflow: hidden;
+  isolation: isolate;
+  background: #000;
+}
+.hero-gallery img {
+  left: auto;
+  width: 78%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 8%;
+  mask-image: linear-gradient(90deg, transparent, black 29%);
+  filter: saturate(0.72) sepia(0.1) brightness(0.88);
+  transition: opacity 1.35s ease-in-out;
+}
+.hero-gallery [aria-hidden="true"] img {
+  opacity: 0;
+}
+.hero-gallery .hospital {
+  object-position: 39% 60%;
+}
+.hero-gallery .checkup {
+  width: 69%;
+  object-position: 40% 36%;
+}
+/* Keep the scrim above every photo, including both sides of a crossfade. */
+.hero-gallery::after {
+  content: "";
+  z-index: 1;
+  background:
+    linear-gradient(180deg, rgb(0 0 0 / 0.9), rgb(0 0 0 / 0.65) 5.5rem, transparent 34%),
+    linear-gradient(0deg, rgb(0 0 0 / 0.9), transparent 32%),
+    linear-gradient(90deg, black 18%, rgb(0 0 0 / 0.73) 31%, transparent 57%, rgb(25 15 10 / 0.16));
+}
+.hero .wrap {
+  position: relative;
+}
+.hero :focus-visible,
+.site-header:not(.is-solid) :focus-visible {
+  outline-color: currentColor;
+}
+.hero-words {
+  align-self: center;
+  padding-block: 8rem 1.5rem;
+}
+.hero-words h1 {
+  font-size: clamp(2rem, 3.25vw, 3.5rem);
+  line-height: 1.09;
+}
+.hero-words h1:not(:lang(en)) {
+  font-size: clamp(1.625rem, 2.6vw, 3rem);
+  line-height: 1.4;
+}
+.hero-words .lead {
+  max-width: min(23rem, 34vw);
+  margin-top: 1.25rem;
+  font-size: 1rem;
+  line-height: 1.55;
+  color: rgb(255 255 255 / 0.92);
+}
+.hero-actions {
+  margin-top: 1.75rem;
+}
+.hero-actions .btn {
+  background: var(--bone);
+  font-size: 0.875rem;
+  gap: 1.25rem;
+  border-radius: 2px;
+  padding-inline: 1rem;
+}
+.hero-actions .btn:hover {
+  background: var(--sand);
+}
+.hero-actions .btn:focus-visible {
+  outline-color: white;
+}
+.hero-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  padding-block: 1.25rem;
+  min-height: 5.25rem;
+}
+.gallery-controls:not([hidden]) {
+  display: flex;
+  align-items: center;
+  margin-right: -0.75rem;
+}
+.gallery-controls button {
+  display: grid;
+  place-items: center;
+}
+.gallery-controls svg {
+  width: 1.35rem;
+  height: 1.35rem;
+}
+.gallery-controls [data-previous] svg {
+  transform: rotate(180deg);
+}
+.gallery-controls [data-playback] svg {
+  width: 1rem;
+  height: 1rem;
+}
+.gallery-controls button:hover {
+  color: var(--sand);
+}
+.gallery-controls .counter {
+  font-size: 0.8125rem;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .hero-words > * {
+    animation: settle 1.1s cubic-bezier(0.2, 0.7, 0.2, 1) backwards;
+  }
+  .hero-words > :nth-child(2) {
+    animation-delay: 0.12s;
+  }
+  .hero-words > :nth-child(3) {
+    animation-delay: 0.24s;
+  }
+  @keyframes settle {
+    from {
+      opacity: 0;
+      transform: translateY(14px);
+    }
+  }
+}
+@media (max-aspect-ratio: 1/1), (max-width: 42rem) {
+  .hero-gallery img {
+    top: 6rem;
+    height: 63%;
+    width: 100%;
+    mask-image: none;
+    object-position: 45% 18%;
+  }
+  .hero-gallery .checkup {
+    width: 100%;
+    height: min(60%, 85vw);
+    top: 9rem;
+    object-position: 60% 35%;
+    mask-image: linear-gradient(transparent, black 12%, black 76%, transparent);
+  }
+  .hero-gallery .hospital {
+    top: 3rem;
+    object-position: 50% 68%;
+  }
+  .hero-gallery::after {
+    background:
+      linear-gradient(180deg, black 6rem, rgb(0 0 0 / 0.75) 7.5rem, transparent 12rem),
+      linear-gradient(0deg, black 37%, rgb(0 0 0 / 0.8) 46%, transparent 61%);
+  }
+  .hero-words {
+    align-self: end;
+    padding-top: max(22rem, 48svh);
+  }
+  .hero-words h1 {
+    font-size: clamp(1.75rem, 8.4vw, 2.75rem);
+  }
+  .hero-words h1:not(:lang(en)) {
+    font-size: clamp(1.375rem, 7vw, 2.375rem);
+  }
+  .hero-words h1:lang(ta) {
+    font-size: clamp(1.25rem, 6.25vw, 2.125rem);
+  }
+  .hero-words .lead {
+    max-width: 23rem;
+    margin-top: 1rem;
+  }
+  .hero-actions {
+    margin-top: 1.25rem;
+  }
+  .hero-foot {
+    padding-block: 0.5rem 1rem;
+    min-height: 4.25rem;
+  }
+  .hero .credit {
+    max-width: 10em;
+    font-size: 0.75rem;
+  }
+  /* Long translations can make the section taller than the screen.
+     Keep the photo and fade aligned with the visible area above the copy. */
+  .hero-gallery:not(:lang(en)) {
+    max-height: max(40rem, 100svh);
+  }
+  .hero-gallery:not(:lang(en))::after {
+    background:
+      linear-gradient(180deg, black 7rem, rgb(0 0 0 / 0.85) 9rem, transparent 13rem),
+      linear-gradient(0deg, black 39%, rgb(0 0 0 / 0.82) 50%, transparent 63%);
+  }
+}
+@media (max-width: 42rem) and (max-height: 46rem) {
+  .hero-gallery img {
+    height: 57%;
+  }
+  .hero-gallery::after {
+    background:
+      linear-gradient(180deg, black 6rem, transparent 11rem),
+      linear-gradient(0deg, black 43%, rgb(0 0 0 / 0.83) 50%, transparent 60%);
+  }
+}

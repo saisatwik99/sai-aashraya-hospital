@@ -1,4 +1,4 @@
-import type { PhotoName } from "@/config/photos";
+import type { SharedPhotoName } from "@/config/photos";
 
 type Titled = { title: string; body: string };
 
@@ -27,7 +27,6 @@ export type Dictionary = {
   header: {
     mainNav: string;
     language: string;
-    appointments: string;
     menu: string;
     openMenu: string;
     closeMenu: string;
@@ -35,24 +34,25 @@ export type Dictionary = {
   common: {
     /** Shown in place of a telephone number that has not been confirmed. */
     toBeAnnounced: string;
-    /** The small note on a photograph taken at a medicare camp. */
-    campChip: string;
     campPhotosNote: string;
   };
   hero: {
-    place: string;
     /** The headline, a phrase to a line. */
     title: string[];
-    /** The word of the headline that is set in sandal. */
-    titleAccent: string;
     lead: string;
     primary: string;
-    secondary: string;
+    campusCaption: string;
     photoCaption: string;
+    checkupCaption: string;
     slideshow: string;
+    previous: string;
+    next: string;
+    pause: string;
+    play: string;
     /** `{current}` and `{total}` are replaced with numbers. */
     slide: string;
   };
+  mission: { title: string; body: string; promise: string };
   freeCare: { label: string; title: string; points: string[] };
   services: {
     label: string;
@@ -67,30 +67,26 @@ export type Dictionary = {
     steps: { call: Titled; visit: Titled; papers: Titled };
     after: string;
     phoneLabel: string;
-    callLabel: string;
     notice: string;
   };
   emergency: { label: string; title: string; takes: string; doesNotTake: string; phoneLabel: string };
   about: {
     label: string;
+    pageLabel: string;
     title: string;
     paragraphs: string[];
     figures: { beds: string; acres: string; areas: string };
     hospitalCaption: string;
-    stages: { land: string; rising: string; colours: string };
     linkLabel: string;
   };
   faqs: { label: string; title: string; items: { question: string; answer: string }[] };
   contact: { title: string; name: string; address: string };
   footer: {
     motto: string;
-    /** The word of the motto that is set in sandal. */
-    mottoAccent: string;
     note: string;
     copyright: string;
-    onThisPage: string;
     navLabel: string;
   };
   /** What each photograph shows, for people who cannot see it. */
-  photoAlt: Record<PhotoName, string>;
+  photoAlt: Record<SharedPhotoName, string>;
 };
