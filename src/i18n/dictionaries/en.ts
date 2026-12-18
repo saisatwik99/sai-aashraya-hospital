@@ -1,9 +1,9 @@
 import type { Dictionary } from "../dictionary";
 
 /*
- * The original text of the site. It is a draft: the facts come from
- * saiaashraya.org and the project brief, and the wording needs to be read and
- * approved by Sai Aashraya Trust and the hospital's clinical team before the
+ * Draft based on the Trust’s website, project brief, presentation and
+ * correspondence. Sai Aashraya Trust and the hospital’s clinical team
+ * need to review and approve this wording before the
  * site goes live. When a sentence changes here, change it in the other four
  * dictionaries too.
  */
@@ -14,7 +14,7 @@ export const en: Dictionary = {
   meta: {
     title: "Sai Aashraya Super Speciality Hospital",
     description:
-      "A 220-bed hospital in Vemagal, Kolar District, Karnataka, for children and adults with heart conditions and for mothers and their babies. Appointments and treatment are free.",
+      "The 220-bed hospital in Vemagal, Kolar District, Karnataka, is not yet open to patients. Commissioning is planned for early 2027.",
   },
   brand: {
     name: "Sai Aashraya",
@@ -42,8 +42,8 @@ export const en: Dictionary = {
   },
   hero: {
     title: ["A temple of healing,", "where all care is free."],
-    lead: "Heart care for children and adults, and care for mothers and their babies in Vemagal, Karnataka.",
-    primary: "How to get an appointment",
+    lead: "Heart care for children and adults, and care for mothers and their babies. Our hospital in Vemagal is not yet open.",
+    primary: "Appointment information",
     campusCaption: "Vemagal, Karnataka · May 2026",
     photoCaption: "Sai Aashraya medicare camp",
     checkupCaption: "Bengaluru medicare camp",
@@ -54,59 +54,68 @@ export const en: Dictionary = {
     play: "Play slideshow",
     slide: "Photograph {current} of {total}",
   },
+  updates: {
+    label: "Key updates",
+    title: "Preparing to welcome patients",
+    body: "Commissioning is planned for early 2027. We will announce the exact opening date, appointment helpline, emergency line and hours here.",
+    eligibilityLabel: "Who the hospital will serve",
+    eligibility:
+      "SASSH will treat only people from the lowest income group who are covered by Ayushman Bharat – Pradhan Mantri Jan Arogya Yojana (PM-JAY) and relevant State Government schemes.",
+    readMore: "Read the hospital update in Hridaya Spandanam (English)",
+  },
   mission: {
     title: "To Love All – Serve All.",
-    body: "This hospital is a sanctuary that extends state of the art, holistic and loving Medicare to the most underserved amongst us, unconditionally and without cost.",
+    body: "We take the highest quality Seva offerings to the most underserved locations, aiming to instill our core values of Equality, Integrity, Unity, and Fraternity to empower self-reliance in individuals and communities.",
     promise: "Treatment is completely free",
   },
   freeCare: {
     label: "Free care, no agents",
     title: "Nobody can charge you for care here.",
     points: [
-      "Appointments and treatment at the hospital are free.",
-      "Appointments are given only on the hospital's helpline.",
+      "Appointments and treatment will be entirely free of cost.",
+      "Appointments have not begun. Once they do, they will be available only through the hospital’s helpline.",
       "No person or agency is authorised to arrange an appointment or to collect money on our behalf.",
     ],
   },
   services: {
     label: "Our services",
-    title: "What we care for",
-    lead: "The hospital has 220 beds and gives itself to two kinds of care.",
+    title: "Two areas of care",
+    lead: "Our 220-bed Temple of Healing in Vemagal, Kolar District, will provide loving, high-quality medical care, entirely free of cost, to those who need it most.",
     areas: {
       cardiac: {
-        title: "Paediatric and adult cardiac care",
-        body: "Heart care for children, including those born with heart conditions, and for adults with heart disease.",
+        title: "Paediatric & Adult Cardiac Care",
+        body: "We will care for children and adults with heart disease, including children born with heart conditions.",
       },
       motherChild: {
-        title: "Mother and child care",
-        body: "Obstetric and gynaecological care for women, and care for mothers and their babies through pregnancy and childbirth.",
+        title: "Mother & Child Care (OB/GYN)",
+        body: "We will provide obstetric and gynaecological care for women and care for mothers and babies through pregnancy and childbirth.",
       },
     },
   },
   appointments: {
     label: "Appointments & admissions",
-    title: "How to receive care",
-    lead: "Every visit begins with a phone call. The hospital does not register outpatients who arrive without an appointment.",
+    title: "Appointment information",
+    lead: "The hospital is not yet seeing patients or taking appointments. Please do not travel to the hospital for care.",
     steps: {
       call: {
-        title: "Call the helpline",
-        body: "Tell us about the patient and the illness. We will give you a day and a time to come.",
+        title: "By telephone only",
+        body: "When appointments begin, they will be available only by calling the hospital’s helpline.",
       },
       visit: {
-        title: "Come on your day",
-        body: "A doctor will see the patient and explain the care that is needed, including admission to the hospital if it is required.",
+        title: "Before you travel",
+        body: "Wait until you have an appointment. The outpatient department will not register walk-in patients.",
       },
-      papers: { title: "Bring your papers", body: papers },
+      papers: { title: "Papers for your appointment", body: papers },
     },
-    after: "When treatment ends, you are given a printed summary to take home.",
+    after: "At the end of treatment, you will receive a printed summary to take home.",
     phoneLabel: "Appointment helpline",
-    notice: "Appointments are free. Nobody else can book one for you or take money for it.",
+    notice: "Appointments and treatment will be free. SASSH works through no agents. Do not pay anyone to arrange a visit.",
   },
   emergency: {
     label: "Emergency care",
-    title: "In an emergency",
-    takes: "The emergency department receives cardiac emergencies, and obstetric and gynaecological emergencies.",
-    doesNotTake: "SASSH does not take trauma cases. Patients with traumatic injuries will be stabilised and transferred.",
+    title: "Emergency care is not yet available",
+    takes: "In an emergency, go now to the nearest emergency department that is open. Do not come to SASSH.",
+    doesNotTake: "Once open, SASSH will receive cardiac, obstetric and gynaecological emergencies. SASSH will not take trauma cases. Patients with traumatic injuries will be stabilised and transferred to another hospital.",
     phoneLabel: "Emergency line",
   },
   about: {
@@ -114,9 +123,9 @@ export const en: Dictionary = {
     pageLabel: "About the hospital",
     title: "A hospital built out of love",
     paragraphs: [
-      "For years, Sai Aashraya's volunteers have taken free medical care to people who live far from a doctor, through medicare camps in villages and in cities.",
-      "The camps kept finding children with heart conditions, and mothers and elders who needed surgery. A camp cannot give that care, and their families could not afford it elsewhere. So Sai Aashraya Trust built a hospital for them.",
-      "It stands on five acres in Vemagal, in Karnataka's Kolar district. We call it a temple of healing: a place where care is given with love, and without cost.",
+      "For nine years, Sai Aashraya’s dedicated team of volunteers has carried out Super Speciality Medicare Camps in the most under-served communities, touching the lives of more than 1,35,000 patients.",
+      "We encountered a constant challenge in facilitating timely surgeries for children and elders in need. It was at this juncture that we felt an overwhelming need to build our own haven of healing, a Super Speciality Hospital which will function as a Temple of Healing.",
+      "The hospital stands on five acres in Vemagal, Kolar District, Karnataka.",
     ],
     figures: { beds: "beds", acres: "acres in Vemagal", areas: "areas of care" },
     hospitalCaption: "The hospital, May 2026",
@@ -127,28 +136,28 @@ export const en: Dictionary = {
     title: "What patients ask",
     items: [
       {
-        question: "Is treatment really free?",
-        answer: "Yes. Appointments and treatment at the hospital are free.",
+        question: "Will treatment be free?",
+        answer: "Yes. Appointments and treatment will be entirely free of cost.",
       },
       {
-        question: "How do I get an appointment?",
-        answer: "Call the appointment helpline. Appointments are given only by telephone.",
+        question: "Can I get an appointment now?",
+        answer: "No. When appointments begin, they will be available only by telephone through the hospital’s helpline.",
       },
       {
         question: "Can I come without an appointment?",
         answer:
-          "No. The hospital does not register outpatients without an appointment. In a cardiac emergency, or an obstetric or gynaecological emergency, come to the emergency department.",
+          "No. The hospital is not yet open. Once it opens, outpatient visits will require an appointment. In an emergency, go now to the nearest emergency department that is open.",
       },
       {
         question: "Can someone arrange an appointment for me?",
         answer:
-          "Only the helpline gives appointments. No person or agency is authorised to arrange one for you, or to collect money on the hospital's behalf.",
+          "No person or agency is authorised to arrange an appointment or collect money on the hospital’s behalf.",
       },
-      { question: "What should I bring?", answer: papers },
+      { question: "What papers will I need for my appointment?", answer: papers },
     ],
   },
   contact: {
-    title: "Where to find us",
+    title: "Hospital address",
     name: "Sai Aashraya Super Speciality Hospital",
     address: "Vemagal, Kolar District, Karnataka",
   },

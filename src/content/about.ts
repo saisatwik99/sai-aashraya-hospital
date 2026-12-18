@@ -1,11 +1,9 @@
 import type { AboutPhotoName } from "@/config/photos";
 
 /*
- * The words of the About page, in English. They are Sai Aashraya's own: taken
- * from the hospital's presentation (April 2026), the newsletter Hridaya
- * Spandanam (Annual Edition 2025–26) and saiaashraya.org, as set out in the
- * content draft the Trust is reviewing. Change a sentence here only when the
- * Trust changes it.
+ * English draft for the Trust's review. The Trust's latest correspondence
+ * takes precedence over the hospital presentation (April 2026), Hridaya
+ * Spandanam (Annual Edition 2025–26) and saiaashraya.org.
  *
  * The page is in English alone until the Trust approves the words. They are
  * then translated, and move into `src/i18n/dictionaries` with the rest.
@@ -14,20 +12,20 @@ export const about = {
   meta: {
     title: "About · Sai Aashraya Super Speciality Hospital",
     description:
-      "Sai Aashraya Super Speciality Hospital is a project of Sai Aashraya Trust: a 220-bed Temple of Healing in Vemagal, Kolar District, near Bengaluru, providing holistic and loving Medicare, absolutely free of cost.",
+      "Sai Aashraya Trust is preparing to open its 220-bed Super Speciality Hospital in Vemagal, Kolar District, near Bengaluru. Commissioning is planned for early 2027.",
   },
 
   opening: {
     label: "About",
     title: "A dream built on Love and Selfless Service",
-    lead: "Sai Aashraya Super Speciality Hospital is a project of Sai Aashraya Trust: a 220-bed Temple of Healing in Vemagal, Kolar District, near Bengaluru, providing holistic and loving Medicare, absolutely free of cost.",
+    lead: "Sai Aashraya Trust is preparing to open Sai Aashraya Super Speciality Hospital in Vemagal, Kolar District, near Bengaluru. Commissioning of this 220-bed Temple of Healing is planned for early 2027.",
     photoCaption: "The hospital, May 2026",
   },
 
   story: {
     title: "Our story",
     opening:
-      "For nine years, Sai Aashraya's dedicated team of volunteers has carried out Super Speciality Medicare Camps in the most under-served communities, touching the lives of more than 1,40,000 patients.",
+      "For nine years, Sai Aashraya’s dedicated team of volunteers has conducted Super Speciality Medicare Camps in the most underserved communities.",
     paragraphs: [
       "While witnessing significant improvements in the health and overall well-being of individuals in these remote areas, we encountered a constant challenge in facilitating timely surgeries for children and elders in need. Despite our earnest attempts to collaborate with various private and charitable healthcare institutions, we faced obstacles rooted in two key issues – lack of affordability and insufficient prioritization.",
       "As the number of patients treated continued to rise, so did the demand for invasive procedures. It was at this juncture that we felt an overwhelming need to build our own haven of healing, a Super Speciality Hospital which will function as a Temple of Healing.",
@@ -58,9 +56,11 @@ export const about = {
     title: "From vision to reality",
     body: [
       "Construction of Sai Aashraya Super Speciality Hospital began in January 2022 with a sacred vision to create a world-class Temple of Healing for the most underserved. Over the next three years, this vision steadily took shape through the collective efforts of our trustees, volunteers, advisors, partners, and supporters from India and abroad. By December 2025, the civil construction of the hospital campus was substantially completed.",
+      "Sai Aashraya Super Speciality Hospital (SASSH) will specialise in Paediatric and Adult Cardiac Care, as well as Mother & Child Care (OB/GYN).",
+      "As a policy, SASSH will treat only people from the lowest income group who are covered by Ayushman Bharat – Pradhan Mantri Jan Arogya Yojana (PM-JAY) and relevant State Government Schemes.",
     ],
     closing:
-      "What began as a dream has now become an institution of hope, compassion, and excellence — built to serve generations to come.",
+      "This Temple of Healing will offer holistic and loving Medicare, entirely free of cost.",
     /* When each photograph of the site was taken. */
     dates: {
       "site-2021-10": "October 2021",
@@ -85,7 +85,7 @@ export const about = {
       },
       {
         label: "The vision of our hospital",
-        body: "To provide the highest quality of healthcare to the most underserved amongst us. This will be a healing haven — a hospital that promises solace and recovery.",
+        body: "Our vision is to establish our hospital as a Centre of Excellence, delivering the highest quality of healthcare to the most underserved among our brethren. This endeavor is our humble offering to our Motherland, Bharat.",
       },
     ],
     values: {
@@ -114,31 +114,35 @@ export const about = {
         "That one question, straight from the heart of that little Angel, lit the spark of Love in our hearts, and Sai Aashraya was born.",
     },
     paragraphs: [
-      "Sai Aashraya is a non-profit organisation headquartered in Bengaluru, India. Our Seva initiatives, centred around the four pillars of Food & Nutrition, Medicare, Educare and Sociocare, have touched millions of lives over the last nine years. Sai Aashraya Super Speciality Hospital is a project of the Trust.",
+      "Sai Aashraya Trust is a non-profit organization headquartered in Bengaluru, Bharat (India) and is also registered in the United States as Sai Aashraya Inc., a 501(c)(3) non-profit organization.",
+      "Our plans for the hospital’s long-term financial sustainability combine recurring donor support in Bharat and abroad, reimbursements under PM-JAY and State healthcare schemes, CSR and research partnerships, and prudent financial stewardship.",
+      "The heartfelt participation of our volunteers continues to strengthen our work and amplify the spirit of Seva that guides our institution.",
     ],
     registration:
       "Sai Aashraya Trust is a Public Charitable Trust registered under Sections 12A and 80G of the Indian Income Tax Act 1961, and under FCRA.",
-    pillarsTitle: "The four pillars",
+    pillarsTitle: "The four pillars of Seva (Service)",
+    impact:
+      "In the last nine years, Sai Aashraya has touched 3.6 million+ lives through diverse Seva initiatives aimed at holistic transformation.",
     pillars: {
       food: {
         title: "Food & Nutrition",
         line: "Nourishing the body and igniting the mind.",
-        figure: "9.2 million fresh and healthy meals served.",
+        figure: "Over 9 million fresh and healthy meals served as of May 2026.",
       },
       medicare: {
         title: "Medicare",
         line: "Delivering state-of-the-art healthcare with Love.",
-        figure: "More than 1,40,000 patients treated through Super Speciality Medicare Camps.",
+        figure: "Medical care provided to over 1,35,000 patients.",
       },
       educare: {
         title: "Educare",
         line: "Illuminating minds and enriching hearts.",
-        figure: "10 schools with nearly 2,500 children under Sai Aashraya's wings.",
+        figure: "10 schools adopted.",
       },
       sociocare: {
         title: "Sociocare",
         line: "Empowering communities.",
-        figure: "Six villages adopted under the Sai Aashraya Village Integrated Programme (SAVIP).",
+        figure: "6 villages adopted in remote parts of Bharat.",
       },
     },
   },
@@ -189,7 +193,7 @@ export const about = {
   },
 
   campus: {
-    label: "The campus",
+    label: "The campus plan",
     title: ["Built for excellence.", "Designed for safety.", "Dedicated to compassionate care."],
     figures: [
       { value: "220", label: "beds" },
@@ -199,7 +203,7 @@ export const about = {
     ],
     parts: [
       {
-        title: "Clinical infrastructure",
+        title: "Planned clinical facilities",
         items: [
           "9 modular operation theatres: 4 for Cardiothoracic and Vascular Surgery, 3 for Obstetrics and Gynaecology, 2 for General Surgery",
           "An advanced Cath Lab",
@@ -208,14 +212,14 @@ export const about = {
           "A Central Sterile Services Department, an essential backbone of safe surgical care and infection control",
         ],
         closing:
-          "Great care has also gone into ensuring the highest standards of infection prevention, safety and operational readiness through seamless flooring, high-quality anti-bacterial and anti-fungal paint, advanced CSSD systems for sterilization, and robust medical gas infrastructure to support critical areas of the hospital.",
+          "The hospital’s design includes seamless flooring, anti-bacterial and anti-fungal paint, advanced sterilisation systems and medical gas infrastructure to support critical care.",
       },
       {
-        title: "A campus built around every human need",
+        title: "Facilities planned for patients and families",
         intro:
-          "Food and accommodation are provided to patients' attendants at no cost during their stay at the hospital. These facilities reflect our belief that compassionate healthcare must embrace not only the patient, but also the family members who accompany and care for them.",
+          "We believe that compassionate healthcare must embrace not only the patient, but also the family members who accompany and care for them.",
         items: [
-          "Furnished accommodation for one attendant per patient",
+          "Furnished accommodation for attendants",
           "The Central Seva Kitchen, with the capacity to prepare and serve approximately 10,000 fresh, healthy and nutritious meals every day, and a dining hall for 400 people",
           "A Rehabilitation Centre for long-term recovery and supportive care",
           "A Children's Library and Play Area",
@@ -223,12 +227,12 @@ export const about = {
         ],
       },
       {
-        title: "A green campus",
+        title: "A campus designed for sustainability",
         items: [
-          "A Net Zero building, with a 1.3 MW solar power plant and solar water heaters in all buildings",
+          "A 1.3 MW solar power plant and solar water heaters in all buildings, with Net Zero as the goal",
           "Twin walls with insulation on all outer walls, reducing the need for air conditioning",
           "Architecture that lets in daylight and ensures better ventilation",
-          "A zero-discharge campus for waste and water, with rainwater harvesting and treated water reused for landscaping",
+          "Rainwater harvesting and reuse of treated water for landscaping as part of a zero-discharge campus design",
         ],
       },
     ],
@@ -256,7 +260,7 @@ export const about = {
     },
     villages: {
       title: "Beyond the hospital walls",
-      body: "Along with the establishment of our hospital, Sai Aashraya is extending its embrace to over 50 surrounding villages through the Sai Aashraya Village Integrated Programme (SAVIP).",
+      body: "Sai Aashraya plans to extend the Sai Aashraya Village Integrated Programme (SAVIP) to over 50 villages surrounding the hospital.",
     },
   },
 

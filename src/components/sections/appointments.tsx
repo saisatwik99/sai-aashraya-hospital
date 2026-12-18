@@ -15,6 +15,7 @@ export function Appointments({ t }: { t: Dictionary }) {
           title={appointments.title}
           lead={appointments.lead}
         >
+          <a href="#eligibility" className="link mt-5">{t.updates.eligibilityLabel}</a>
           <div className="helpline">
             <p className="label">{appointments.phoneLabel}</p>
             <p className="display-l">

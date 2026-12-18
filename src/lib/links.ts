@@ -3,7 +3,7 @@ import { defaultLocale, type Locale, localePath } from "@/i18n/locales";
 import { withBasePath } from "./base-path";
 
 /** Whether a page has been written in the given language. */
-const hasPage = (page: PageId, locale: Locale) => (pages[page].locales as readonly Locale[]).includes(locale);
+export const hasPage = (page: PageId, locale: Locale) => (pages[page].locales as readonly Locale[]).includes(locale);
 
 /** The address of a section of the home page, from any page of the site. */
 export const sectionHref = (section: string, locale: Locale) => `${localePath(locale)}#${section}`;
@@ -19,6 +19,8 @@ export function pageHref(page: PageId | undefined, locale: Locale) {
 export function linkHref(link: SiteLink, locale: Locale) {
   if (link.url) return link.url;
   if (link.page && hasPage(link.page, locale)) return pageHref(link.page, locale);
+  // Volunteer has no localised home section. Use the English draft until it is translated.
+  if (link.page && !link.section) return pageHref(link.page, defaultLocale);
   return sectionHref(link.section ?? "top", locale);
 }
 

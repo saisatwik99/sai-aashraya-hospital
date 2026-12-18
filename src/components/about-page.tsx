@@ -2,6 +2,7 @@ import { about } from "@/content/about";
 import { getDictionary } from "@/i18n/get-dictionary";
 import { defaultLocale } from "@/i18n/locales";
 import { Campus } from "./about/campus";
+import { Gallery } from "./about/gallery";
 import { Making } from "./about/making";
 import { Opening } from "./about/opening";
 import { People } from "./about/people";
@@ -27,6 +28,7 @@ export function AboutPage() {
       <Trust content={about} t={t} />
       <People content={about} />
       <Campus content={about} />
+      <Gallery />
       <Planned content={about} />
     </PageShell>
   );

@@ -9,6 +9,7 @@ import { Hero } from "./sections/hero";
 import { Mission } from "./sections/mission";
 import { Questions } from "./sections/questions";
 import { Services } from "./sections/services";
+import { Updates } from "./sections/updates";
 
 /** The home page, in the order a patient needs it. */
 export function HomePage({ locale }: { locale: Locale }) {
@@ -17,8 +18,9 @@ export function HomePage({ locale }: { locale: Locale }) {
     <PageShell locale={locale} t={t}>
       <Hero t={t} />
       <Mission t={t} />
+      <Updates t={t} />
       <FreeCare t={t} />
-      <Services t={t} />
+      <Services t={t} locale={locale} />
       <Appointments t={t} />
       <Emergency t={t} />
       <About t={t} locale={locale} />

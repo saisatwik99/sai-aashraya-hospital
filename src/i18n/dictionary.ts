@@ -52,6 +52,14 @@ export type Dictionary = {
     /** `{current}` and `{total}` are replaced with numbers. */
     slide: string;
   };
+  updates: {
+    label: string;
+    title: string;
+    body: string;
+    eligibilityLabel: string;
+    eligibility: string;
+    readMore: string;
+  };
   mission: { title: string; body: string; promise: string };
   freeCare: { label: string; title: string; points: string[] };
   services: {

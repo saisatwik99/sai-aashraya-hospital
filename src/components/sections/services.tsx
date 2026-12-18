@@ -1,9 +1,12 @@
 import { serviceAreas } from "@/config/site";
 import type { Dictionary } from "@/i18n/dictionary";
+import type { Locale } from "@/i18n/locales";
+import { hasPage, pageHref } from "@/lib/links";
+import { ArrowRightIcon } from "../icons";
 import { Photo } from "../photo";
 import { SectionHeading } from "./section-heading";
 
-export function Services({ t }: { t: Dictionary }) {
+export function Services({ t, locale }: { t: Dictionary; locale: Locale }) {
   const { services } = t;
   return (
     <section id="services" className="band on-tint" aria-labelledby="services-title">
@@ -23,7 +26,14 @@ export function Services({ t }: { t: Dictionary }) {
                   />
                   <span className="credit">{t.hero.photoCaption}</span>
                 </div>
-                <h3 className="display-m">{title}</h3>
+                <h3 className="display-m">
+                  {hasPage("services", locale) ? (
+                    <a className="inline-flex items-center gap-3 hover:underline" href={`${pageHref("services", locale)}#${id}`}>
+                      {title}
+                      <ArrowRightIcon className="size-5 shrink-0" />
+                    </a>
+                  ) : title}
+                </h3>
                 <p>{body}</p>
               </article>
             );

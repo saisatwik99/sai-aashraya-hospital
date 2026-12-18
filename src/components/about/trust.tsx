@@ -35,6 +35,7 @@ export function Trust({ content, t }: { content: AboutContent; t: Dictionary }) 
 
       <div className={sectionGap}>
         <h3 className="label border-t border-line pt-8">{trust.pillarsTitle}</h3>
+        <p className="mt-4 max-w-[48rem] font-display text-2xl leading-[1.45] text-pretty">{trust.impact}</p>
         <ul className="mt-8 grid gap-x-6 gap-y-12 sm:grid-cols-2 lg:grid-cols-4">
           {pillars.map(({ id, photo, focus }) => {
             const pillar = trust.pillars[id];

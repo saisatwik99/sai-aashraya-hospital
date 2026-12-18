@@ -20,6 +20,8 @@ export const phones: { helpline: string | null; emergency: string | null } = {
 export const mainSite = "https://saiaashraya.org";
 export const mainSiteLabel = "saiaashraya.org";
 export const hospitalStoryUrl = `${mainSite}/saiaashraya-super-speciality-hospital`;
+export const volunteerUrl = `${mainSite}/volunteer`;
+export const hospitalUpdateUrl = "https://saiaashraya.substack.com/p/hridaya-spandanam-2025-26";
 
 /*
  * The pages of the site besides the home page, and the languages each one has
@@ -28,6 +30,8 @@ export const hospitalStoryUrl = `${mainSite}/saiaashraya-super-speciality-hospit
  */
 export const pages = {
   about: { path: "/about/", locales: ["en"] },
+  services: { path: "/services/", locales: ["en"] },
+  volunteer: { path: "/volunteer/", locales: ["en"] },
 } as const satisfies Record<string, { path: string; locales: readonly Locale[] }>;
 
 export type PageId = keyof typeof pages;
@@ -46,14 +50,14 @@ export type SiteLink = {
 
 const pageLinks = {
   about: { id: "about", section: "about", page: "about" },
-  services: { id: "services", section: "services" },
+  services: { id: "services", page: "services", section: "services" },
   appointments: { id: "appointments", section: "appointments" },
   questions: { id: "questions", section: "questions" },
-  volunteer: { id: "volunteer", url: `${mainSite}/volunteer` },
+  volunteer: { id: "volunteer", page: "volunteer" },
   contribute: { id: "contribute", url: `${mainSite}/contribute` },
 } satisfies Record<SiteLink["id"], SiteLink>;
 
-/* Giving stays apart from the patient's journey: Volunteer and Contribute lead to the main Sai Aashraya site. */
+/* The Trust handles contributions on its own site, separate from patient care. */
 export const headerLinks: SiteLink[] = [
   pageLinks.about,
   pageLinks.services,

@@ -15,7 +15,15 @@ export function Opening({ content }: { content: AboutContent }) {
             {opening.title}
           </h1>
         </div>
-        <p className="lead muted max-w-[30rem]">{opening.lead}</p>
+        <div className="max-w-[30rem]">
+          <p className="lead muted">{opening.lead}</p>
+          <nav className="small mt-6 flex flex-wrap gap-x-6 gap-y-3" aria-label="On this page">
+            <a className="link" href="#story-title">Our story</a>
+            <a className="link" href="#mission-title">Mission &amp; values</a>
+            <a className="link" href="#trust-title">The Trust</a>
+            <a className="link" href="#gallery">Photo gallery</a>
+          </nav>
+        </div>
       </div>
 
       <figure className="relative bg-tint">
